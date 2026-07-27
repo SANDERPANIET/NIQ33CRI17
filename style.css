@@ -1,0 +1,1016 @@
+*{
+    box-sizing:border-box;
+}
+
+
+body{
+
+    margin:0;
+
+    background:white;
+
+    color:#111;
+
+    font-family:"Times New Roman", Times, serif;
+
+}
+
+
+
+/* =====================
+        HOME
+===================== */
+
+
+.home{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+.main-logo{
+
+    width:100%;
+
+    height:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    cursor:pointer;
+
+}
+
+
+
+.main-numbers{
+
+    position:absolute;
+
+    z-index:1;
+
+    font-size:430px;
+
+    font-weight:bold;
+
+    line-height:.75;
+
+    text-align:center;
+
+}
+
+
+
+.main-numbers span{
+
+    display:block;
+
+    color:white;
+
+    animation:breathe 5s infinite ease-in-out;
+
+    text-shadow:
+
+    0 8px 30px rgba(0,0,0,.12),
+
+    0 0 40px rgba(218,165,80,.25);
+
+}
+
+
+
+@keyframes breathe{
+
+0%,100%{
+
+    color:white;
+
+}
+
+
+50%{
+
+    color:rgba(218,165,80,0.85);
+
+}
+
+}
+
+
+
+
+.main-name{
+
+    position:relative;
+
+    z-index:2;
+
+    font-size:90px;
+
+    font-weight:bold;
+
+    letter-spacing:10px;
+
+    text-align:center;
+
+}
+
+
+
+.main-name span{
+
+    display:block;
+
+}
+
+
+
+
+
+
+
+/* =====================
+       LOGO UNIVERSALE
+===================== */
+
+
+.top-logo{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding-top:40px;
+
+    position:relative;
+
+    z-index:5;
+
+}
+
+
+
+.small-name{
+
+    font-size:55px;
+
+    font-weight:bold;
+
+    letter-spacing:8px;
+
+    z-index:2;
+
+    text-shadow:
+
+    0 3px 12px rgba(0,0,0,.15),
+
+    0 0 25px rgba(255,255,255,.35);
+
+}
+
+
+
+.small-name span{
+
+    margin:0 10px;
+
+}
+
+
+
+.small-numbers{
+
+    position:absolute;
+
+    display:flex;
+
+    align-items:center;
+
+    color:rgba(218,165,80,0.85);
+
+    font-size:70px;
+
+    font-weight:bold;
+
+    text-shadow:
+
+    0 5px 18px rgba(0,0,0,.18),
+
+    0 0 25px rgba(218,165,80,.25);
+
+}
+
+
+
+.small-numbers span:first-child{
+
+    margin-right:260px;
+
+}
+
+
+
+.small-numbers span:last-child{
+
+    margin-left:240px;
+
+}
+
+
+
+
+
+
+
+
+/* =====================
+       DISCOGRAFIA
+===================== */
+
+
+.catalog{
+
+    text-align:center;
+
+    padding-top:30px;
+
+    padding-bottom:100px;
+
+}
+
+
+
+.catalog h1{
+
+    font-family:Georgia,serif;
+
+    font-size:60px;
+
+    font-weight:normal;
+
+    letter-spacing:18px;
+
+    margin-bottom:30px;
+
+    text-shadow:
+
+    0 5px 20px rgba(0,0,0,.08);
+
+}
+
+
+
+.catalog h2{
+
+    font-family:Arial,Helvetica,sans-serif;
+
+    font-size:26px;
+
+    font-weight:500;
+
+    letter-spacing:12px;
+
+    margin-top:55px;
+
+    margin-bottom:40px;
+
+}
+
+
+
+
+
+.covers{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:70px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+
+
+
+
+/* =====================
+       ALBUM CARD
+===================== */
+
+
+.album{
+
+    width:280px;
+
+    text-decoration:none;
+
+    color:inherit;
+
+    text-align:center;
+
+    position:relative;
+
+    opacity:0;
+
+    animation:albumAppear .8s ease forwards;
+
+}
+
+
+
+.album:nth-child(1){
+
+    animation-delay:.1s;
+
+}
+
+
+.album:nth-child(2){
+
+    animation-delay:.2s;
+
+}
+
+
+.album:nth-child(3){
+
+    animation-delay:.3s;
+
+}
+
+
+
+
+
+.album img{
+
+    width:280px;
+
+    height:280px;
+
+    object-fit:cover;
+
+    display:block;
+
+    border-radius:2px;
+
+    box-shadow:
+
+    0 20px 45px rgba(0,0,0,.22);
+
+    transition:
+
+    transform .5s ease,
+
+    box-shadow .5s ease;
+
+}
+
+
+
+
+
+.album:hover img{
+
+    transform:
+
+    translateY(-10px)
+
+    scale(1.05);
+
+
+
+    box-shadow:
+
+    0 35px 70px rgba(0,0,0,.30),
+
+    0 0 40px rgba(218,165,80,.35);
+
+}
+
+
+
+
+
+.album h3{
+
+    font-family:Arial,Helvetica,sans-serif;
+
+    font-size:17px;
+
+    font-weight:500;
+
+    letter-spacing:4px;
+
+    margin-top:25px;
+
+    transition:.3s ease;
+
+}
+
+
+
+.album:hover h3{
+
+    transform:translateY(-4px);
+
+}
+
+
+
+.album p{
+
+    font-family:Arial,Helvetica,sans-serif;
+
+    font-size:14px;
+
+    letter-spacing:3px;
+
+    color:#777;
+
+    margin-top:10px;
+
+}
+
+
+
+
+
+@keyframes albumAppear{
+
+
+from{
+
+    opacity:0;
+
+    transform:
+
+    translateY(40px)
+
+    scale(.95);
+
+}
+
+
+to{
+
+    opacity:1;
+
+    transform:
+
+    translateY(0)
+
+    scale(1);
+
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+/* =====================
+   SFONDO CATALOGO ORO/BEIGE
+===================== */
+
+
+body.catalog-page{
+
+    position:relative;
+
+    overflow-x:hidden;
+
+    background:white;
+
+}
+
+
+
+body.catalog-page::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:-35%;
+
+
+    background:
+
+
+    radial-gradient(
+
+    circle at 20% 20%,
+
+    rgba(218,165,80,.45),
+
+    transparent 35%
+
+    ),
+
+
+    radial-gradient(
+
+    circle at 80% 70%,
+
+    rgba(180,170,150,.55),
+
+    transparent 40%
+
+    ),
+
+
+    linear-gradient(
+
+    135deg,
+
+    #ffffff 0%,
+
+    #f7f5f1 35%,
+
+    #e8e3d8 70%,
+
+    #cfc6b9 100%
+
+    );
+
+
+
+    filter:blur(45px);
+
+
+    animation:catalogMove 20s ease-in-out infinite alternate;
+
+
+    z-index:-3;
+
+}
+
+
+
+
+
+
+
+body.catalog-page::after{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+
+    background:
+
+    rgba(255,255,255,.30);
+
+
+
+    backdrop-filter:blur(15px);
+
+
+    z-index:-2;
+
+}
+
+
+
+
+
+
+
+@keyframes catalogMove{
+
+
+0%{
+
+    transform:
+
+    scale(1)
+
+    translate(-2%,-2%);
+
+}
+
+
+
+100%{
+
+    transform:
+
+    scale(1.15)
+
+    translate(2%,2%);
+
+}
+
+
+}
+
+/* =====================
+      GLOBAL PLAYER
+   FLOATING APPLE STYLE
+===================== */
+
+
+.global-player{
+
+    position:fixed;
+
+    bottom:25px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:min(850px,90%);
+
+    height:90px;
+
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(25px);
+
+
+    border-radius:30px;
+
+
+    box-shadow:
+
+    0 20px 60px rgba(0,0,0,.25);
+
+
+    border:1px solid rgba(0,0,0,.08);
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+
+    padding:15px 25px;
+
+
+    z-index:999;
+
+
+}
+
+
+
+/* CANZONE */
+
+.player-song{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    min-width:260px;
+
+}
+
+
+
+#player-cover{
+
+
+    width:60px;
+
+    height:60px;
+
+
+    border-radius:15px;
+
+
+    object-fit:cover;
+
+
+    box-shadow:
+
+    0 8px 20px rgba(0,0,0,.2);
+
+
+}
+
+
+
+.player-info h3{
+
+
+    margin:0;
+
+
+    font-family:Arial,Helvetica,sans-serif;
+
+
+    font-size:15px;
+
+
+    letter-spacing:1px;
+
+
+    max-width:250px;
+
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    text-overflow:ellipsis;
+
+
+}
+
+
+
+.player-info p{
+
+
+    margin:5px 0 0;
+
+
+    font-family:Arial,Helvetica,sans-serif;
+
+
+    font-size:12px;
+
+
+    color:#777;
+
+
+}
+
+
+/* CONTROLLI GLOBAL IDENTICI AL PLAYER NORMALE */
+
+.global-controls{
+
+    display:flex;
+    align-items:center;
+    gap:25px;
+
+}
+
+
+.global-controls button{
+
+    border:none;
+    background:none;
+    cursor:pointer;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    transition:.35s ease;
+
+}
+
+
+
+.global-controls button:hover{
+
+    transform:
+    translateY(-4px)
+    scale(1.1);
+
+}
+
+
+
+.global-controls svg{
+
+    width:28px;
+
+    height:28px;
+
+    fill:none;
+
+    stroke:#111;
+
+    stroke-width:2;
+
+}
+
+
+
+/* PLAY GLOBALE */
+
+#play-global{
+
+
+    width:55px;
+
+    height:55px;
+
+
+    border-radius:50%;
+
+
+    background:#111;
+
+
+}
+
+
+
+#play-global svg{
+
+
+    width:28px;
+
+    height:28px;
+
+
+    fill:white;
+
+    stroke:white;
+
+
+}
+
+
+/* BARRA */
+
+.global-progress{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:10px;
+
+
+    width:260px;
+
+
+    font-family:Arial,Helvetica,sans-serif;
+
+
+    font-size:11px;
+
+
+    color:#777;
+
+
+}
+
+
+
+.global-bar{
+
+
+    flex:1;
+
+
+    height:5px;
+
+
+    background:#ddd;
+
+
+    border-radius:20px;
+
+
+    overflow:hidden;
+
+
+}
+
+
+
+#global-fill{
+
+
+    height:100%;
+
+
+    width:0%;
+
+
+    background:#111;
+
+
+    border-radius:20px;
+
+
+}
+
+
+
+
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+
+.global-player{
+
+
+    width:94%;
+
+
+    height:75px;
+
+
+    padding:10px 15px;
+
+
+    bottom:15px;
+
+
+}
+
+
+
+#player-cover{
+
+
+    width:50px;
+
+    height:50px;
+
+
+}
+
+
+
+.player-info h3{
+
+
+    font-size:12px;
+
+
+}
+
+
+
+.global-progress{
+
+
+    display:none;
+
+
+}
+
+
+
+.global-controls{
+
+
+    gap:12px;
+
+
+}
+
+
+
+#play-global{
+
+
+    width:45px;
+
+    height:45px;
+
+
+}
+
+
+}
